@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/label"
+        android:layout_width="44dp"
+        android:layout_height="wrap_content"
+        android:text="亮度"
+        android:textColor="#FF9C968A"
+        android:textSize="12sp" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/slider"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:stepSize="1"
+        android:valueFrom="-100"
+        android:valueTo="100"
+        app:haloColor="#33E9C46A"
+        app:labelBehavior="gone"
+        app:thumbColor="#FFE9C46A"
+        app:thumbWidth="14dp"
+        app:thumbHeight="14dp"
+        app:thumbElevation="0dp"
+        app:trackColorActive="#3AFFFFFF"
+        app:trackColorInactive="#3AFFFFFF"
+        app:trackHeight="3dp"
+        app:trackStopIndicatorSize="0dp" />
+
+    <TextView
+        android:id="@+id/value"
+        android:layout_width="38dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text="0"
+        android:textColor="#FFE9C46A"
+        android:textSize="12sp" />
+
+</LinearLayout>

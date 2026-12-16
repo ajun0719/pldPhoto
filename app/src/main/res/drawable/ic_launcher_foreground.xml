@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 相纸白框 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,22 L78,22 A4,4 0 0 1 82,26 L82,82 A4,4 0 0 1 78,86 L30,86 A4,4 0 0 1 26,82 L26,26 A4,4 0 0 1 30,22 Z" />
+
+    <!-- 画面：夕阳渐变 -->
+    <path
+        android:fillColor="#FFF3A65C"
+        android:pathData="M31,27 L77,27 L77,68 L31,68 Z" />
+    <path
+        android:fillColor="#FFE8794F"
+        android:pathData="M31,47 L77,47 L77,68 L31,68 Z" />
+    <path
+        android:fillColor="#FF7C5C8A"
+        android:pathData="M31,27 L77,27 L77,44 L31,44 Z" />
+
+    <!-- 太阳 -->
+    <path
+        android:fillColor="#FFFFE9B8"
+        android:pathData="M54,50 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+    <!-- 地平线 -->
+    <path
+        android:fillColor="#FF3E3A4A"
+        android:pathData="M31,60 L77,60 L77,68 L31,68 Z" />
+</vector>

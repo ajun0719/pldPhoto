@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PolaroidLab" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FFE9C46A</item>
+        <item name="colorOnPrimary">#FF231F1A</item>
+        <item name="colorSecondary">#FFB08968</item>
+        <item name="android:statusBarColor">#FF0E0E10</item>
+        <item name="android:navigationBarColor">#FF0E0E10</item>
+        <item name="android:windowBackground">#FF0E0E10</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
